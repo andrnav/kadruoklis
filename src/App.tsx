@@ -26,7 +26,7 @@ function EmptyState({ onPick }: { onPick: () => void }) {
           <span className="flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-600/20 text-sky-400 transition group-hover:scale-105">
             <Upload className="h-8 w-8" />
           </span>
-          <span className="text-xl font-semibold text-white">Įkelkite nuotraukas kadravimui</span>
+          <span className="text-xl font-semibold text-white">Įkelkite nuotraukas kadruokliui</span>
           <span className="text-sm text-zinc-400">Spauskite čia arba numeskite failus (ar įklijuokite Ctrl+V) bet kurioje puslapio vietoje</span>
         </button>
         <div className="mt-6 grid gap-3 sm:grid-cols-2">
