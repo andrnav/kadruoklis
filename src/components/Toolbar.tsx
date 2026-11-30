@@ -27,7 +27,7 @@ export function Toolbar({ onPick }: { onPick: () => void }) {
           <Crop className="h-4 w-4" />
         </span>
         <div className="leading-tight">
-          <h1 className="text-sm font-bold text-white">Foto kadravimas</h1>
+          <h1 className="text-sm font-bold text-white">Kadruoklis</h1>
           <p className="text-[11px] text-zinc-500">{count ? `${count} nuotr. · ${units} vnt.` : "kadravimas · kokybė · konvertavimas"}</p>
         </div>
       </div>
